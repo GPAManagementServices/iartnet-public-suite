@@ -1,0 +1,69 @@
+publiccodeYmlVersion: "0.2"
+name: iartnet
+url: "https://github.com/GPAManagementServices/iartnet-suite"
+softwareVersion: "1.0.0"
+releaseDate: "2026-06-28"
+platforms:
+  - web
+categories:
+  - content-management
+  - website
+  - data-collection
+developmentStatus: active
+softwareType: suite
+description:
+  it:
+    localisedName: IARTNET
+    shortDescription: >
+      Suite software per gestione e narrazione del patrimonio culturale AFAM
+      (Accademia di Brera): portale pubblico, CMS, ingestion dati, IIIF, proxy.
+    longDescription: >
+      IARTNET è un ecosistema multi-componente composto da quattro repository
+      deployabili (frontend Nuxt, backoffice Laravel/Filament, API ingestion
+      PostgreSQL/IIIF, reverse proxy Nginx) orchestrati da un quinto repository
+      di documentazione e onboarding (questo repo).
+    features:
+      - PNRR
+      - PNRR/Beneficiari/Istituti di ricerca e AFAM
+      - PNRR/Misura/1.4.1
+  en:
+    localisedName: IARTNET
+    shortDescription: AFAM cultural heritage platform suite (Brera Academy).
+legal:
+  license: AGPL-3.0-or-later
+maintenance:
+  type: internal
+  contacts:
+    - name: Accademia di Brera
+      affiliation: Accademia di Brera
+    - name: GPA Management Services
+      email: info@gpams.it
+      affiliation: GPA Management Services
+localisation:
+  availableLanguages:
+    - it
+    - en
+applicationSuite:
+  name: IARTNET
+  description: >
+    Componenti della suite IARTNET — vedere README per ordine di deploy.
+  applications:
+    - name: iartnet-frontend
+      url: "https://github.com/GPAManagementServices/iartnet_frontend"
+      description: Portale pubblico Nuxt 3
+    - name: iartnet-backoffice
+      url: "https://github.com/GPAManagementServices/iartnet_backoffice"
+      description: CMS Laravel/Filament + API v1
+    - name: iartnet-ingestion
+      url: "https://github.com/GPAManagementServices/iartnet_ingestion"
+      description: API ingestion, master DB, IIIF P3, ETL
+    - name: iartnet-proxy
+      url: "https://github.com/GPAManagementServices/iartnet_proxy"
+      description: Reverse proxy Nginx + TLS
+it:
+  conforme:
+    - modello-interoperabilita
+    - gdpr
+  countryExtensionVersion: "0.2"
+  piattaforme:
+    - web
